@@ -1,16 +1,40 @@
-## Hi there 👋
+👋 Hi, I'm Adarsha
 
-<!--
-**Adarsha068/Adarsha068** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💼 DevOps Engineer with 2 years of experience
+🚀 Passionate about automation, cloud infrastructure, and scalable systems
 
-Here are some ideas to get you started:
+🧑‍💻 About Me
+🔧 DevOps Engineer with hands-on experience in CI/CD, cloud, and automation
+☁️ Skilled in building and managing cloud-native applications
+📈 Focused on improving deployment speed, reliability, and performance
+🤝 Team player with strong problem-solving skills
+⚙️ Tech Stack & Tools
+🚀 DevOps & CI/CD
+Jenkins
+GitHub Actions
+GitLab CI/CD
+Azure DevOps
+☁️ Cloud Platforms
+AWS (EC2, S3, Lambda, RDS, VPC)
+Microsoft Azure
+Google Cloud Platform (GCP)
+🐳 Containers & Orchestration
+Docker
+Kubernetes
+Helm
+🔧 Infrastructure as Code (IaC)
+Terraform
+AWS CloudFormation
+Ansible
+📊 Monitoring & Logging
+Prometheus
+Grafana
+ELK Stack (Elasticsearch, Logstash, Kibana)
+🧰 Other Tools
+Linux (Ubuntu, CentOS)
+Bash Scripting
+Python
+Git
+📌 Experience
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🗓️ 2 Years of Experience as DevOps Engineer
